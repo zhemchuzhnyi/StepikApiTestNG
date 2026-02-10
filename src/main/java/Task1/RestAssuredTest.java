@@ -14,13 +14,11 @@ public class RestAssuredTest {
                 baseUri("https://reqres.in/api").
                 header("x-api-key", "reqres-free-v1").
         when().
-
                 // 2. Отправляем GET-запрос к эндпоинту /users с параметрами
                 queryParam("page", 1).
                 queryParam("per_page", 3).
                 get("/users").
         then().assertThat().
-
                 // 3. Проверяем статус код ответа
                 statusCode(200).
 
